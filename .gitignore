@@ -1,0 +1,17 @@
+# secrets
+.env
+*.token
+credentials*.json
+token*.json
+client_secret*.json
+
+# local tools
+.obsidian/
+__pycache__/
+.venv/
+.vscode/
+
+# system
+Thumbs.db
+desktop.ini
+~$*
