@@ -83,4 +83,4 @@ Built during my Business Intelligence internship at Digiledge (May to June 2026)
 
 ## Author
 
-Arjun Sudheer · [LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE) · YOUR-EMAIL
+Arjun Sudheer ·
